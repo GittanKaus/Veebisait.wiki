@@ -7,6 +7,7 @@ Saidil on HTTPS sertifikaat ja admin kataloogile pääseb ainlt läbi login lehe
 Lehel on kasutatud originaalset materjali.
 
 ## Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms ja on olemas vastav vaade nt /uritused vms. Post Type on ise loodud, mitte ei ole valmislahendus. Post Type’i ja sellele kohase vaate loomiseks võib kasutada mingisugust lisateeki. E-poe puhul on tootel eriväli nt kaunisus, mehelikkus, naiselikkus (1-10) vms.
+Lehel on kaks post type'i photos ja videos.
 
 ## Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt eraldi lisatud DISQUS vms, mitte sisseehitatud moodul.
 
@@ -34,6 +35,7 @@ Eelmisel pildil on ka näha reCAPTCHA olemas olu.
 <img src="https://preview.ibb.co/cLPfLG/404.png" alt="404" border="0">
 
 ## Saidil on töötav otsing. 
+Otsing asub lehe jaluses.
 
 ## Saidil on töötav RSS viide.
 

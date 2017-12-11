@@ -31,3 +31,5 @@
 16. [Simple Page Tester](https://wordpress.org/plugins/simple-page-tester/)-A/B testimiseks.
 
 17. [Visual Composer Website Builder](https://visualcomposer.io/download/)-Võimaldab kujundada lehtede sisu detailsemalt.
+
+18. [Custom Post Type UI](https://wordpress.org/plugins/custom-post-type-ui/)-Pluginaga saab luua post type.
